@@ -88,9 +88,9 @@ export default function Hero() {
             transition: "all 0.8s ease-out 0.4s",
           }}
         >
-          Kami menyediakan jasa perbaikan dan perawatan berbagai peralatan elektronik
-          rumah tangga dengan teknisi berpengalaman, pengerjaan cepat, dan garansi
-          service.
+          Kami menyediakan jasa perbaikan berbagai peralatan elektronik
+          yang ditangani langsung oleh teknisi ahli dengan pengerjaan teliti
+          dan terpercaya.
         </p>
 
         <div

@@ -4,12 +4,12 @@ import { useState } from "react";
 import ScrollAnimation from "./ScrollAnimation";
 
 const galleryItems = [
-  { emoji: "📺", label: "Perbaikan TV LED", color: "#0EA5E9" },
-  { emoji: "❄️", label: "Service AC Split", color: "#06B6D4" },
+  { emoji: "📺", label: "Perbaikan TV LED, LCD, Tabung", color: "#0EA5E9" },
   { emoji: "🧊", label: "Perbaikan Kulkas", color: "#0284C7" },
   { emoji: "👕", label: "Service Mesin Cuci", color: "#0891B2" },
-  { emoji: "🔧", label: "Penggantian Komponen", color: "#0369A1" },
-  { emoji: "⚡", label: "Instalasi Elektronik", color: "#0E7490" },
+  { emoji: "🔊", label: "Rakit & Service Audio", color: "#0369A1" },
+  { emoji: "⚡", label: "Instalasi & Arsitektur Listrik", color: "#0E7490" },
+  { emoji: "🌀", label: "Service Kipas & Pompa", color: "#06B6D4" },
 ];
 
 export default function Gallery() {

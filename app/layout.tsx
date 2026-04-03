@@ -11,11 +11,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "TupangServiceElektronik | Service Elektronik Profesional & Terpercaya",
   description:
-    "Tupang Service Elektronik - Jasa service TV, AC, Kulkas, Mesin Cuci dan peralatan elektronik lainnya. Teknisi berpengalaman, pengerjaan cepat, garansi service. Hubungi kami di 082162703047.",
+    "Tupang Service Elektronik - Solusi perbaikan TV, kulkas, mesin cuci, dan instalasi listrik. Ditangani langsung oleh teknisi ahli dengan hasil yang teliti dan terpercaya. Hubungi kami di 082162703047.",
   keywords: [
     "service elektronik",
     "service TV",
-    "service AC",
+    "tupang service",
     "service kulkas",
     "service mesin cuci",
     "tupang service",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "TupangServiceElektronik | Service Elektronik Profesional",
     description:
-      "Jasa service elektronik profesional & terpercaya. TV, AC, Kulkas, Mesin Cuci dan lainnya.",
+      "Service elektronik profesional dan terpercaya. Melayani perbaikan TV, Kulkas, Mesin Cuci dan Instalasi Listrik.",
     type: "website",
     locale: "id_ID",
   },

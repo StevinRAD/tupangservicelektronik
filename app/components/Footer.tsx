@@ -37,8 +37,8 @@ export default function Footer() {
               className="text-sm leading-relaxed max-w-xs"
               style={{ color: "var(--text-muted)" }}
             >
-              Service elektronik profesional dan terpercaya. Melayani perbaikan TV, AC,
-              kulkas, mesin cuci, dan peralatan elektronik lainnya.
+              Service elektronik profesional dan terpercaya. Melayani perbaikan TV,
+              kulkas, mesin cuci, dan instalasi listrik.
             </p>
           </div>
 
@@ -68,20 +68,29 @@ export default function Footer() {
           </div>
 
           {/* Services */}
-          <div>
+          <div className="md:col-span-2">
             <h4
-              className="text-sm font-bold uppercase tracking-wider mb-4"
+              className="text-sm font-bold uppercase tracking-wider mb-6"
               style={{ color: "var(--text-primary)" }}
             >
               Layanan
             </h4>
-            <ul className="space-y-2">
-              {["Service TV", "Service AC", "Service Kulkas", "Service Mesin Cuci", "Instalasi"].map(
-                (s) => (
-                  <li key={s}>
-                    <span className="text-sm" style={{ color: "var(--text-muted)" }}>
-                      {s}
-                    </span>
+            <ul className="space-y-3">
+              {[
+                "Service TV",
+                "Rakit & Service Audio",
+                "Instalasi Listrik",
+                "Service Kulkas",
+                "Service Mesin Cuci",
+              ].map((item) => (
+                  <li key={item}>
+                    <a
+                      href="#layanan"
+                      className="text-sm transition-colors hover:translate-x-1 inline-block"
+                      style={{ color: "var(--text-muted)" }}
+                    >
+                      {item}
+                    </a>
                   </li>
                 )
               )}

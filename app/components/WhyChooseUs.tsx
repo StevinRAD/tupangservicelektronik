@@ -9,8 +9,8 @@ const features = [
         <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" />
       </svg>
     ),
-    title: "Teknisi Berpengalaman",
-    desc: "Tim teknisi kami telah berpengalaman bertahun-tahun menangani berbagai jenis kerusakan elektronik.",
+    title: "Ditangani Ahlinya",
+    desc: "Perbaikan ditangani langsung oleh teknisi spesialis yang ahli di bidangnya untuk hasil yang presisi dan berkualitas.",
   },
   {
     icon: (
@@ -18,8 +18,8 @@ const features = [
         <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
       </svg>
     ),
-    title: "Pengerjaan Cepat",
-    desc: "Kami mengutamakan kecepatan tanpa mengorbankan kualitas. Sebagian besar perbaikan selesai dalam hari yang sama.",
+    title: "Pengerjaan Terukur",
+    desc: "Waktu pengerjaan disesuaikan dengan tingkat kerusakan agar hasil perbaikan tetap optimal dan tahan lama.",
   },
   {
     icon: (
@@ -36,8 +36,8 @@ const features = [
         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
       </svg>
     ),
-    title: "Garansi Service",
-    desc: "Setiap perbaikan kami berikan garansi untuk memberikan rasa aman dan kepuasan pelanggan.",
+    title: "Layanan Terjamin",
+    desc: "Jika terjadi kendala kembali setelah perbaikan, kami siap melakukan pengecekan ulang demi kepuasan Anda.",
   },
   {
     icon: (

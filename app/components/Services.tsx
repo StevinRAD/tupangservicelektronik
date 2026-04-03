@@ -6,12 +6,17 @@ const services = [
   {
     icon: "📺",
     title: "Service TV",
-    desc: "Perbaikan TV LED, LCD, dan berbagai jenis TV lainnya. Menangani masalah layar, suara, mainboard, dan komponen lainnya.",
+    desc: "Perbaikan TV LED, LCD, dan TV Tabung. Menangani masalah layar, suara, mainboard, dan komponen lainnya.",
   },
   {
-    icon: "❄️",
-    title: "Service AC",
-    desc: "Service dan perawatan AC segala merk. Cuci AC, isi freon, perbaikan kompresor, dan instalasi unit baru.",
+    icon: "🔊",
+    title: "Rakit & Service Audio",
+    desc: "Spesialis perbaikan Mixer dan perakitan sistem audio: Amplifier, Speaker, hingga pembuatan Kotak Speaker kustom.",
+  },
+  {
+    icon: "🏢",
+    title: "Instalasi & Arsitektur Listrik",
+    desc: "Perencanaan arsitektur kelistrikan bangunan, pemasangan titik listrik baru, panel, dan perbaikan konsleting.",
   },
   {
     icon: "🧊",
@@ -25,13 +30,8 @@ const services = [
   },
   {
     icon: "🔌",
-    title: "Peralatan Elektronik Lainnya",
-    desc: "Service dispenser, rice cooker, microwave, setrika, kipas angin, pompa air, dan elektronik rumah tangga lainnya.",
-  },
-  {
-    icon: "🛠️",
-    title: "Instalasi & Perawatan",
-    desc: "Jasa instalasi pemasangan unit baru dan perawatan berkala untuk menjaga elektronik Anda tetap prima.",
+    title: "Peralatan Elektronik Lain",
+    desc: "Service Dispenser, Rice Cooker, Microwave, Kipas Angin, Pompa Air, dan elektronik rumah tangga lainnya.",
   },
 ];
 

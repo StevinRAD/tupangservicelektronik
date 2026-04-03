@@ -6,8 +6,8 @@ import ScrollAnimation from "./ScrollAnimation";
 const testimonials = [
   {
     name: "Budi Santoso",
-    role: "Pelanggan Tetap",
-    text: "Service AC saya cepat dan hasilnya memuaskan. AC kembali dingin seperti baru. Teknisinya juga ramah dan menjelaskan masalahnya dengan baik.",
+    role: "Pelanggan",
+    text: "TV Tabung lama saya yang mati total akhirnya bisa hidup lagi setelah dibawa ke sini. Sangat puas dengan hasinya, teknisi handal dan tepat waktu.",
     rating: 5,
   },
   {
@@ -25,7 +25,7 @@ const testimonials = [
   {
     name: "Dewi Lestari",
     role: "Karyawan Swasta",
-    text: "Kulkas 2 pintu saya tidak dingin, teknisi datang ke rumah dan langsung ditangani. Sangat profesional dan ada garansi servicenya.",
+    text: "Kulkas 2 pintu saya tidak dingin, langsung ditangani oleh teknisinya. Sangat profesional dan bertanggung jawab jika ada kendala di kemudian hari.",
     rating: 4,
   },
   {
@@ -55,30 +55,16 @@ function Stars({ count }: { count: number }) {
 }
 
 export default function Testimonials() {
-  const [current, setCurrent] = useState(0);
-  const timer = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
-
-  useEffect(() => {
-    timer.current = setInterval(() => {
-      setCurrent((p) => (p + 1) % testimonials.length);
-    }, 5000);
-    return () => clearInterval(timer.current);
-  }, []);
-
-  const goTo = (i: number) => {
-    setCurrent(i);
-    clearInterval(timer.current);
-    timer.current = setInterval(() => {
-      setCurrent((p) => (p + 1) % testimonials.length);
-    }, 5000);
-  };
+  // Duplicate testimonials for seamless marquee effect
+  const repeatedTestimonials = [...testimonials, ...testimonials];
 
   return (
     <section
       id="testimoni"
+      className="overflow-hidden"
       style={{ background: "var(--section-alt-bg)" }}
     >
-      <div className="section-container">
+      <div className="max-w-[1400px] mx-auto px-4 py-20">
         <ScrollAnimation>
           <div className="accent-line" />
           <h2 className="section-title">Apa Kata Pelanggan</h2>
@@ -88,43 +74,59 @@ export default function Testimonials() {
           </p>
         </ScrollAnimation>
 
-        <ScrollAnimation>
-          <div className="max-w-2xl mx-auto">
-            {/* Testimonial Card */}
-            <div
-              className="relative rounded-3xl p-8 sm:p-10 transition-all duration-500"
-              style={{
-                background: "var(--bg-card)",
-                border: "1px solid var(--border-color)",
-                boxShadow: "var(--shadow-md)",
-                minHeight: "280px",
-              }}
-            >
-              {/* Quote icon */}
-              <div
-                className="absolute top-6 right-8 text-5xl font-serif leading-none opacity-10"
-                style={{ color: "var(--accent-primary)" }}
-              >
-                &ldquo;
-              </div>
+        <div className="relative mt-10">
+          {/* Masking gradients for smooth entry/exit */}
+          <div 
+            className="absolute inset-y-0 left-0 w-20 sm:w-40 z-10 pointer-events-none"
+            style={{ 
+              background: "linear-gradient(to right, var(--section-alt-bg), transparent)" 
+            }}
+          />
+          <div 
+            className="absolute inset-y-0 right-0 w-20 sm:w-40 z-10 pointer-events-none"
+            style={{ 
+              background: "linear-gradient(to left, var(--section-alt-bg), transparent)" 
+            }}
+          />
 
+          <div className="animate-marquee">
+            {repeatedTestimonials.map((item, i) => (
               <div
-                key={current}
-                style={{ animation: "fadeInUp 0.5s ease-out" }}
+                key={i}
+                className="w-[300px] sm:w-[400px] mx-3 sm:mx-5 flex flex-col gap-4 rounded-3xl p-6 sm:p-8"
+                style={{
+                  background: "var(--bg-card)",
+                  border: "1px solid var(--border-color)",
+                  boxShadow: "var(--shadow-md)",
+                  flexShrink: 0,
+                }}
               >
-                <Stars count={testimonials[current].rating} />
+                {/* Quote icon */}
+                <div
+                  className="flex justify-between items-start"
+                >
+                  <Stars count={item.rating} />
+                  <div
+                    className="text-4xl font-serif opacity-10"
+                    style={{ color: "var(--accent-primary)", lineHeight: 1 }}
+                  >
+                    &ldquo;
+                  </div>
+                </div>
+
                 <p
-                  className="text-base sm:text-lg leading-relaxed mb-6 italic"
+                  className="text-sm sm:text-base leading-relaxed italic"
                   style={{ color: "var(--text-secondary)" }}
                 >
-                  &ldquo;{testimonials[current].text}&rdquo;
+                  {item.text}
                 </p>
-                <div className="flex items-center gap-3">
+
+                <div className="flex items-center gap-3 mt-auto pt-4 border-t border-dashed border-gray-200 dark:border-gray-800">
                   <div
-                    className="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold text-sm"
+                    className="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-xs"
                     style={{ background: "var(--accent-gradient)" }}
                   >
-                    {testimonials[current].name
+                    {item.name
                       .split(" ")
                       .map((w) => w[0])
                       .join("")
@@ -135,39 +137,20 @@ export default function Testimonials() {
                       className="font-bold text-sm"
                       style={{ color: "var(--text-primary)" }}
                     >
-                      {testimonials[current].name}
+                      {item.name}
                     </div>
                     <div
                       className="text-xs"
                       style={{ color: "var(--text-muted)" }}
                     >
-                      {testimonials[current].role}
+                      {item.role}
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
-
-            {/* Dots */}
-            <div className="flex justify-center gap-2 mt-6">
-              {testimonials.map((_, i) => (
-                <button
-                  key={i}
-                  onClick={() => goTo(i)}
-                  className="w-2.5 h-2.5 rounded-full transition-all duration-300"
-                  style={{
-                    background:
-                      i === current
-                        ? "var(--accent-primary)"
-                        : "var(--border-color)",
-                    transform: i === current ? "scale(1.3)" : "scale(1)",
-                  }}
-                  aria-label={`Testimoni ${i + 1}`}
-                />
-              ))}
-            </div>
+            ))}
           </div>
-        </ScrollAnimation>
+        </div>
       </div>
     </section>
   );

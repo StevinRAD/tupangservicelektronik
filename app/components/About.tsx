@@ -72,26 +72,27 @@ export default function About() {
               className="text-base leading-relaxed mb-4"
               style={{ color: "var(--text-secondary)" }}
             >
-              <strong>Tupang Service Elektronik</strong> adalah bengkel service elektronik
-              yang telah melayani masyarakat dengan dedikasi tinggi. Kami berkomitmen
-              untuk memberikan layanan perbaikan terbaik dengan harga yang wajar dan
-              transparan.
+              <strong>Tupang Service Elektronik</strong> adalah bengkel yang telah melayani
+              masyarakat selama <strong>lebih dari 15 tahun</strong>. Berawal dari hobi
+              dan kecintaan yang mendalam pada dunia elektronika, kami telah membangun
+              karir panjang yang didasari oleh integritas dan kepercayaan ribuan pelanggan.
             </p>
             <p
               className="text-base leading-relaxed mb-6"
               style={{ color: "var(--text-secondary)" }}
             >
-              Didukung oleh tim teknisi yang berpengalaman dan peralatan modern, kami
-              mampu menangani berbagai jenis kerusakan elektronik rumah tangga mulai dari
-              TV, AC, kulkas, mesin cuci, hingga peralatan elektronik lainnya.
+              Didukung oleh keahlian spesialis dan peralatan modern, kami mampu menangani
+              berbagai tingkat kesulitan kerusakan—mulai dari televisi klasik (tabung)
+              hingga perakitan sistem audio kustom yang presisi seperti amplifier,
+              speaker, dan mixer profesional.
             </p>
             <p
               className="text-base leading-relaxed mb-8"
               style={{ color: "var(--text-secondary)" }}
             >
-              Kepuasan pelanggan adalah prioritas utama kami. Kami selalu berusaha
-              memberikan pelayanan yang ramah, cepat, dan profesional di setiap
-              pekerjaan yang kami tangani.
+              Kami tidak hanya memperbaiki, tapi juga berinovasi. Dengan pengalaman ribuan
+              jam kerja, kami menjamin setiap perangkat yang Anda percayakan akan ditangani
+              dengan ketelitian tinggi demi mengembalikan performa optimalnya.
             </p>
             <a
               href="https://wa.me/6282162703047?text=Halo%20Tupang%20Service%2C%20saya%20ingin%20bertanya%20tentang%20service%20elektronik"
